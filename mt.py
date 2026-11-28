@@ -225,8 +225,8 @@ def tinted(num, n, a, b, combine, ctx, paint, color_tint):
 n = 431
 side_len = 2
 color_scheme = tinted
-color_tint = "blue"
-operation = pair_digital_sum
+color_tint = "green"
+operation = multiplicative_pair_off
 
 # Color scheme must be grayscale to do highlighting
 do_highlighting = True
@@ -239,7 +239,7 @@ do_multiple = True
 start_range = 2
 end_range = 101
 
-sub_dir = "pair_digital_sum/"
+sub_dir = "multiplicative_pair_off/"
 home_dir = ""
 #
 ##########################################################################################
